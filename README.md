@@ -1,4 +1,8 @@
-# SupportFlow AI
+# Metivra
+
+> Metivra was previously named **SupportFlow AI**. The repository, the
+> `SUPPORTFLOW_` settings prefix, database names and existing file names keep
+> the original name until they are migrated.
 
 [![CI](https://github.com/kanfan/supportflow-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/kanfan/supportflow-ai/actions/workflows/ci.yml)
 
@@ -10,7 +14,7 @@
 > software, except for the limited permissions and exceptions in
 > [LICENSE](LICENSE), including applicable GitHub platform rights.
 
-SupportFlow AI is a learning-focused support copilot for Turkish B2B SaaS teams. It will help support agents prepare faster, source-backed answer drafts from company documentation while keeping a human in control.
+Metivra is a learning-focused support copilot for Turkish B2B SaaS teams. It will help support agents prepare faster, source-backed answer drafts from company documentation while keeping a human in control.
 
 > **Project status (2026-10-10):** Authentication, tenant-scoped tickets,
 > membership/RBAC, append-only audit, the agent workspace, secure document
@@ -36,7 +40,7 @@ SupportFlow AI is a learning-focused support copilot for Turkish B2B SaaS teams.
 
 Support agents often search through product documentation and past solutions manually. This takes time, makes onboarding harder, and can produce inconsistent answers. General-purpose chatbots also create a trust problem when they answer without showing where the information came from.
 
-SupportFlow AI is designed to:
+Metivra is designed to:
 
 - classify incoming support tickets;
 - retrieve relevant information from company documents;
@@ -72,7 +76,7 @@ We will rotate feature ownership rather than permanently dividing the project in
 
 ## Planned architecture
 
-SupportFlow AI is a modular monolith. The API, relay, and background worker share
+Metivra is a modular monolith. The API, relay, and background worker share
 one codebase while domain modules remain separated by clear boundaries.
 
 ```text
